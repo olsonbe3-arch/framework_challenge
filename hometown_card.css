@@ -1,5 +1,26 @@
-.img_1{
-    width 50px;
+
+.card-img-top{
+    width: 350px;
     height: auto;
 }
 
+.card{
+    max-width: 600px;
+}
+ul{
+    font-size: 25px;
+   gap: 10px ;
+}
+.list-group-item{
+    padding: 10px;
+}
+.border-primary {
+ --bs-bc: var(black);
+  border-color: var(--bs-bc);
+}
+.card-title{
+    font-size: 30px;
+}
+.card-text{
+    font-size: 25px;
+}
